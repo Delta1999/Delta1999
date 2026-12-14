@@ -1,7 +1,8 @@
 # Hola, soy Delta 👋
 
-Construyo herramientas en **Python** que unen software, hardware y IA: desde un diseñador 3D que no te deja exportar piezas imposibles de imprimir hasta un cuadro de instrumentos digital para mi coche.
-
+Construyo herramientas en Python · Flask · aiohttp · JavaScript · Three.js · SQLite · pytest · Playwright · Java (Android) · Linux
+ que unen software, hardware y IA: desde lo que opino que es mucho mas que un asistente virtual el cual se automejora, diseña y adapta segun el funcionamiento que ejerce con el usuario, un diseñador 3D que analiza piezas imposibles de imprimir hasta un cuadro de instrumentos digital para mi coche mostrando informacion no ofrecida por la marca
+Buscar las capacidades de hardware para las cuales no han sido diseñados, o sacar un 150% del rendimiento de sus funciones,interconexion de sistemas, diseños ui/ux optimos y un largo etc
 Me gusta partir de un problema real, medirlo y dejarlo verificado con tests.
 
 ## Proyectos destacados
