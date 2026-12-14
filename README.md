@@ -21,5 +21,5 @@ Uso asistentes de IA como herramienta y me quedo con las decisiones: defino el p
 
 ## Contacto
 
-+3403657506
++34603657506
 Jloslop5119@gmail.com
