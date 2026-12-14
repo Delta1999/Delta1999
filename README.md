@@ -21,4 +21,5 @@ Uso asistentes de IA como herramienta y me quedo con las decisiones: defino el p
 
 ## Contacto
 
-<!-- Añade aquí tu email o LinkedIn -->
++3403657506
+Jloslop5119@gmail.com
